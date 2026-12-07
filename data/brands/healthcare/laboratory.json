@@ -421,6 +421,18 @@
       }
     },
     {
+      "displayName": "INOVIE",
+      "id": "inovie-106856568",
+      "locationSet": {"include": ["fr"]},
+      "tags": {
+        "brand": "INOVIE",
+        "brand:wikidata": "Q106856568",
+        "healthcare": "laboratory",
+        "healthcare:speciality": "biology",
+        "name": "INOVIE"
+      }
+    },
+    {
       "displayName": "Invivo (Қазақстан)",
       "id": "invivo-88cd3b",
       "locationSet": {"include": ["kz"]},
