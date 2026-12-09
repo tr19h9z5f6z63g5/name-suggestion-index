@@ -96,6 +96,16 @@
       }
     },
     {
+      "displayName": "SCAR",
+      "id": "scar-621aa2",
+      "locationSet": {"include": ["ch", "fr"]},
+      "tags": {
+        "brand": "SCAR",
+        "name": "SCAR",
+        "shop": "agrarian"
+      }
+    },
+    {
       "displayName": "Southern States",
       "id": "southernstates-0f40aa",
       "locationSet": {"include": ["us"]},
