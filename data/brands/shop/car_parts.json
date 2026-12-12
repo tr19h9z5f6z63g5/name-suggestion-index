@@ -183,6 +183,17 @@
       }
     },
     {
+      "displayName": "Carter-Cash",
+      "id": "cartercash-69f214",
+      "locationSet": {"include": ["fr", "es", "it"]},
+      "tags": {
+        "brand": "Carter-Cash",
+        "brand:wikidata": "Q141690954",
+        "name": "Carter-Cash",
+        "shop": "car_parts"
+      }
+    },
+    {
       "displayName": "Carquest",
       "id": "carquest-c70e2b",
       "locationSet": {"include": ["ca", "us"]},
